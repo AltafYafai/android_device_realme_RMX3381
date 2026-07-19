@@ -19,8 +19,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
-# Inherit from RMX3242 device
-$(call inherit-product, device/realme/RMX3242/device.mk)
+# Inherit from RMX3381 device
+$(call inherit-product, device/realme/RMX3381/device.mk)
 
 # Inherit some common CipherOS stuff.
 $(call inherit-product, vendor/cipher/config/common_full_phone.mk)
@@ -29,16 +29,16 @@ $(call inherit-product, vendor/cipher/config/common_full_phone.mk)
 TARGET_BOOT_ANIMATION_RES := 1080
 
 # Device identifier. This must come after all inclusions.
-PRODUCT_NAME := cipher_RMX3242
-PRODUCT_DEVICE := RMX3242
+PRODUCT_NAME := cipher_RMX3381
+PRODUCT_DEVICE := RMX3381
 PRODUCT_BRAND := realme
-PRODUCT_MODEL := realme Narzo 30 5G
+PRODUCT_MODEL := realme 8s 5G
 PRODUCT_MANUFACTURER := realme
 
 PRODUCT_GMS_CLIENTID_BASE := android-realme
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="sys_mssi_64_cn_armv82-user 13 TP1A.220905.001 1672892460208 release-keys"
+    PRIVATE_BUILD_DESC="RMX3381-user 13 TP1A.220905.001 1672892460208 release-keys"
 
 # Set BUILD_FINGERPRINT variable to be picked up by both system and vendor build.prop
-BUILD_FINGERPRINT := "realme/RMX3242/RE513CL1:13/TP1A.220905.001/R.d50f4e-df7d:user/release-keys"
+BUILD_FINGERPRINT := "realme/RMX3381/RMX3381L1:13/TP1A.220905.001/R.d50f4e-df7d:user/release-keys"

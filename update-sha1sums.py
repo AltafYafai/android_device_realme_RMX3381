@@ -19,7 +19,7 @@
 from hashlib import sha1
 import sys
 
-device='RMX3242'
+device='RMX3381'
 vendor='realme'
 
 lines = [ line for line in open('proprietary-files.txt', 'r') ]

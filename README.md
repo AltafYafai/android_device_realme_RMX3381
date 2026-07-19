@@ -1,11 +1,11 @@
 Copyright (C) 2022 - The CipherOS Project
 
-Device Tree - realme Narzo 30 5G / realme 8 5G (RMX3242)
+Device Tree - realme Narzo 30 5G / realme 8 5G (RMX3381)
 ===============================================================
 
-realme Narzo 30 5G & realme 8 5G ( codenamed _"RMX3242"_) are same devices with just RAM & ROM being the difference between them.
+realme Narzo 30 5G & realme 8 5G ( codenamed _"RMX3381"_) are same devices with just RAM & ROM being the difference between them.
 
-This device tree commonize them as "RMX3242"
+This device tree commonize them as "RMX3381"
 ================================================================
 
 Basic   | Spec Sheet
@@ -24,7 +24,7 @@ Rear Camera  | Triple: 48 MP, f/1.8, 26mm (wide), PDAF;2 MP, f/2.4, (macro);2 MP
 Front Camera | 	16 MP, f/2.1, 26mm (wide)
 Release Month | 2021, June 11
 
-![Realme RMX3242](https://fdn2.gsmarena.com/vv/pics/realme/realme-narzo-30-5g-1.jpg "Realme Narzo 30 5G")
+![Realme RMX3381](https://fdn2.gsmarena.com/vv/pics/realme/realme-narzo-30-5g-1.jpg "Realme Narzo 30 5G")
 
 Note: 
 * This device tree is based on realmeUI 4.0 Firmware.

@@ -14,7 +14,7 @@
 # limitations under the License.
 #
 
-DEVICE_PATH := device/realme/RMX3242
+DEVICE_PATH := device/realme/RMX3381
 BOARD_VENDOR := realme
 
 # Architecture
@@ -40,7 +40,7 @@ TARGET_BOOTLOADER_BOARD_NAME := RM6833
 TARGET_NO_BOOTLOADER := true
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := RMX3241,RMX3242,RMX3381,RE513CL1,RE58A0L1
+TARGET_OTA_ASSERT_DEVICE := RMX3241,RMX3381,RMX3381,RE513CL1,RE58A0L1
 
 # Build
 BUILD_BROKEN_DUP_RULES := true
@@ -143,4 +143,4 @@ SELINUX_IGNORE_NEVERALLOWS := true
 BOARD_VNDK_VERSION := current
 
 # Inherit from the proprietary version
--include vendor/realme/RMX3242/BoardConfigVendor.mk
+-include vendor/realme/RMX3381/BoardConfigVendor.mk

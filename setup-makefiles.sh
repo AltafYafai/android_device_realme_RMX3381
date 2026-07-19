@@ -18,7 +18,7 @@
 
 set -e
 
-export DEVICE=RMX3242
+export DEVICE=RMX3381
 export VENDOR=realme
 
 INITIAL_COPYRIGHT_YEAR=2022
@@ -40,7 +40,7 @@ source "${HELPER}"
 setup_vendor "${DEVICE}" "${VENDOR}" "${ANDROID_ROOT}" false
 
 # Copyright headers and guards
-write_headers "RMX3242"
+write_headers "RMX3381"
 
 # The standard blobs
 write_makefiles "${MY_DIR}/proprietary-files.txt" true
